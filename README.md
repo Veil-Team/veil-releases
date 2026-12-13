@@ -2,47 +2,55 @@
 
 Public release and installer mirror for **Veil** (source code lives in a separate private repository).
 
-- **Latest release (v0.1.0-alpha.19)**: https://github.com/imsudoer/veil-releases/releases/tag/v0.1.0-alpha.19
+- **Latest release (v0.1.0-alpha.20)**: https://github.com/imsudoer/veil-releases/releases/tag/v0.1.0-alpha.20
 - **All releases**: https://github.com/imsudoer/veil-releases/releases
 
 ## Current Versions
 
 | Platform | Version | Guide | Translation |
 | --- | --- | --- | --- |
-| Windows | `0.1.0-alpha.19` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
-| Android | `0.1.0-alpha.19` (code `24`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
-| Keenetic / Entware | `0.1.0-alpha.19` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
-| Server | `0.1.0-alpha.19` | — | — |
+| Windows | `0.1.0-alpha.20` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
+| Android | `0.1.0-alpha.20` (code `25`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
+| Keenetic / Entware | `0.1.0-alpha.20` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
+| Server | `0.1.0-alpha.20` | — | — |
 
-## Release Assets (`v0.1.0-alpha.19`)
+## Release Assets (`v0.1.0-alpha.20`)
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-alpha.19-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-0.1.0-alpha.19-android.apk) | 112.4 MB |
-| [`veil-0.1.0-alpha.19-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-0.1.0-alpha.19-setup.exe) | 24.1 MB |
-| [`veil-0.1.0-alpha.19-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-0.1.0-alpha.19-win64.zip) | 23.6 MB |
-| [`veil-core_0.1.0-alpha.19_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-core_0.1.0-alpha.19_aarch64-3.10.ipk) | 5.1 MB |
-| [`veil-core_0.1.0-alpha.19_armv7sf-k3.2.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-core_0.1.0-alpha.19_armv7sf-k3.2.ipk) | 5.4 MB |
-| [`veil-core_0.1.0-alpha.19_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-core_0.1.0-alpha.19_mipselsf-k3.4.ipk) | 5.2 MB |
-| [`veil-server-0.1.0-alpha.19-linux-amd64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-server-0.1.0-alpha.19-linux-amd64) | 19.4 MB |
-| [`veil-server-0.1.0-alpha.19-linux-arm64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-server-0.1.0-alpha.19-linux-arm64) | 17 MB |
-| [`veil-server-0.1.0-alpha.19-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-server-0.1.0-alpha.19-linux-armv7) | 17.3 MB |
-| [`veil-server-0.1.0-alpha.19-win64.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.19/veil-server-0.1.0-alpha.19-win64.exe) | 19.7 MB |
+| [`veil-0.1.0-alpha.20-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-android.apk) | 112.5 MB |
+| [`veil-0.1.0-alpha.20-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-setup.exe) | 24.1 MB |
+| [`veil-0.1.0-alpha.20-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-win64.zip) | 23.6 MB |
+| [`veil-core_0.1.0-alpha.20_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_aarch64-3.10.ipk) | 5.2 MB |
+| [`veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk) | 5.5 MB |
+| [`veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk) | 5.3 MB |
+| [`veil-server-0.1.0-alpha.20-linux-amd64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-server-0.1.0-alpha.20-linux-amd64) | 19.5 MB |
+| [`veil-server-0.1.0-alpha.20-linux-arm64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-server-0.1.0-alpha.20-linux-arm64) | 17 MB |
+| [`veil-server-0.1.0-alpha.20-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-server-0.1.0-alpha.20-linux-armv7) | 17.3 MB |
+| [`veil-server-0.1.0-alpha.20-win64.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-server-0.1.0-alpha.20-win64.exe) | 19.7 MB |
 
 ## SHA256SUMS
 
 ```text
-9a7e0f3c13b184b578ac5e32c9eaaa2d99a621b468bdbe3a8f1b7c0ef3acb954  veil-0.1.0-alpha.19-android.apk
-8af0c622af3dcb917ee2f46747a9b68c4f2b532c354857bda9b125d44e392c41  veil-0.1.0-alpha.19-setup.exe
-4278d015494db4636e98df08d7279983ef22360e0f1422188dd5feb0c03a2c9b  veil-0.1.0-alpha.19-win64.zip
-69a976ac0c3a71a3f5595490108d7aa8e3cbb71264d264321858b9014fbde6e3  veil-core_0.1.0-alpha.19_aarch64-3.10.ipk
-2567619358c86fb06c4210b9516a4eb040466c87ab9d4641c49e227dc259c025  veil-core_0.1.0-alpha.19_armv7sf-k3.2.ipk
-53c4a2c3c43a35fe9492c57f27e3decec1d44f32fd8b7a2533b6a056a7a043ae  veil-core_0.1.0-alpha.19_mipselsf-k3.4.ipk
-4f914a571497f62f005f39f078f6d2b881646f7bce2c44955c1366e34fc82da2  veil-server-0.1.0-alpha.19-linux-amd64
-54a13536d06a005720dfd16cb1dc14b6f5e44dbe91a1de1e5997491083eae429  veil-server-0.1.0-alpha.19-linux-arm64
-63f790d13a9d4ae47e8789996d2e1f8c5a5aad4d0537a0bd1fc526127ee1efca  veil-server-0.1.0-alpha.19-linux-armv7
-5755294df7b621a1b00eb544599ce9bb041cef421d06674740e0a592d5a8b0b0  veil-server-0.1.0-alpha.19-win64.exe
+0e4779de590d46e3427c1198b9700aae4f8fbe77b97dc5e334e3bd8a14d9c022  veil-0.1.0-alpha.20-android.apk
+a173df1cd35300b1486b4e0c576e6f0a16c9bbb8af7a73da19ab5673ce6e7629  veil-0.1.0-alpha.20-setup.exe
+7b8f62d68e9d37d4cfb8fc5d61d4d1e648151f0df97078bb76bfba4bf0e71148  veil-0.1.0-alpha.20-win64.zip
+f960c70cb33b298b13113f0df1efaf62b44a382a97a2b1198f1215b7120e0fbb  veil-core_0.1.0-alpha.20_aarch64-3.10.ipk
+6ab5e9b5b0b9f35a095a2d98d7158f5744d4d0176552c62f667cfd3b25d43683  veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk
+9c29a44e71083510d53526ba7ad29e759443ef1ac46a7df75183742c3eb36036  veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk
+2cd06b650e66fd6357f5391028fc48ca5e9ddd7e4bdfc8e8d3d2edcab0063dd0  veil-server-0.1.0-alpha.20-linux-amd64
+245506a70927d95939e3b2da341b97f588d5ac2e6dfd867a7dabff2a6f7cd012  veil-server-0.1.0-alpha.20-linux-arm64
+3708e4d0b3241a6b4ee1ceb0f619d1fa3da0930f6c834453c2af8a4b6b854175  veil-server-0.1.0-alpha.20-linux-armv7
+f392ec8e2ed9641a26530fdfde40f86d0188e99f24309c256c25f044d8670aa9  veil-server-0.1.0-alpha.20-win64.exe
 ```
+
+## What's new in alpha.20
+
+- **Immediate reconnect & backoff reset on network recovery (`core/client`, `VeilVpnService.kt`, `watchUplink`)**: switching between Wi-Fi and cellular or recovering internet connectivity on the same interface cancels any stalled dial, clears backoff back to `1 s`, and reconnects immediately without tearing down an already-live session on validation events.
+- **Multi-domain Cloudflare / WSS failover (`core/proto`, `core/linkcfg/wss.go`, `veil-server`)**: `veil://` links and `-wss`/`-wss-url` now accept comma-separated WSS URLs with automatic failover and persistent sticky preference (`wss-state.json`) for the last working domain.
+- **Cloudflare 403/429 & reconnect-storm hardening (`wsclient.go`, `wsserver.go`, `core/client`)**: recognizes non-101 HTTP upgrade errors (`WSStatusError` with `CF-Ray`), puts challenged/rate-limited domains into exponential cooldown (`2m–10m`, cleared on network change), adds browser-style HTTP/1.1 Upgrade headers, enables 30s client idle WebSocket Ping + priority server Ping, adds ±20–25% reconnect jitter, widens `raceStagger` to `450 ms` and `standbyStreamResetAfter` to `45 s`, and bounds reconnect backoff up to `60 s` / `120 s` (standby).
+- **Linux desktop client support (`core/route/*_linux.go`, `core/netbind`, `ui/linux`, `tool/package-linux.sh`)**: Netlink IPv4 split routing, `SO_BINDTODEVICE` physical uplink pinning, Flutter Linux desktop runner, and packaging script.
+- **Desktop UI polish & rule-apply fixes (`ui/`, `cmd/veil-core`)**: centered wide dashboard layouts, pending-changes bar with one-click reconnect/apply, optional **Auto-apply changes** toggle, and immediate `Bypass RU` rule application before reconnect.
 
 ## What's new in alpha.19
 
