@@ -10,7 +10,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 | Platform | Version | Guide | Translation |
 | --- | --- | --- | --- |
 | Windows | `0.1.0-alpha.20` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
-| Android | `0.1.0-alpha.20` (code `28`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
+| Android | `0.1.0-alpha.20` (code `29`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
 | Keenetic / Entware | `0.1.0-alpha.20` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
 | Server | `0.1.0-alpha.20` | — | — |
 
@@ -18,9 +18,9 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-alpha.20-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-android.apk) | 112.6 MB |
-| [`veil-0.1.0-alpha.20-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-setup.exe) | 24.1 MB |
-| [`veil-0.1.0-alpha.20-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-win64.zip) | 23.6 MB |
+| [`veil-0.1.0-alpha.20-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-android.apk) | 114.3 MB |
+| [`veil-0.1.0-alpha.20-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-setup.exe) | 25.3 MB |
+| [`veil-0.1.0-alpha.20-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-win64.zip) | 24.8 MB |
 | [`veil-core_0.1.0-alpha.20_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_aarch64-3.10.ipk) | 5.2 MB |
 | [`veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk) | 5.5 MB |
 | [`veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk) | 5.3 MB |
@@ -32,12 +32,12 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 ## SHA256SUMS
 
 ```text
-b85187c15033a4e0ce3a657c754f7879dace735b03cbc5bc9a61eecb1f4d426a  veil-0.1.0-alpha.20-android.apk
-5b2410e281d84e26e624e3eff8072284d0986201a04be7da7f8fefd2df2669f4  veil-0.1.0-alpha.20-setup.exe
-b52477cbc1558ac802e619735777ed841ffe92a71bdd30d96ff39d0b34385bf5  veil-0.1.0-alpha.20-win64.zip
-b9ee7057512a8300fe774a6ce088871f8ed2f75fc6ffe47db2951f939272a5f6  veil-core_0.1.0-alpha.20_aarch64-3.10.ipk
-0236b644eeb0a31dbd2190bce7f9e051fe085faf57a0cfa0c640726bc621dc98  veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk
-24d8e3afbc0c8f3f3a29cf563f8d089444117ac5a61649f4323e60873d2b62c5  veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk
+60c52e0df85c9bad5f3c32254e7632249e41e35ef68169a767f625f65f3d0a12  veil-0.1.0-alpha.20-android.apk
+c4c45db3cf12f515aa545b3d81878ffb12388a03cba571cf079f6df8cc95b05d  veil-0.1.0-alpha.20-setup.exe
+9d99289dfc2b5a1aec5c79cfe20f943747b2e8835ed47a2e6cc69be079f9f165  veil-0.1.0-alpha.20-win64.zip
+bee741d3aa99af9434a372bad48ec6a292723f9568b44752d51c7390804f0de1  veil-core_0.1.0-alpha.20_aarch64-3.10.ipk
+a71f14131dcddb516cf5e85c251dbf194df033f019bc81ca8d1458c87e70e99e  veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk
+627a16de342ce57e21f3593fe6a0a54bfb4c0cfc7403fe47d5705acde1521e4f  veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk
 ca6f6216a0e5618c3f8295867e28ec42daf60525b9aa3aa4fe4004241b7a3dbd  veil-server-0.1.0-alpha.20-linux-amd64
 2659266ad15b5fd6c4c0819a642f3dea217b3fc2c13a854eecfdc635b529c8d4  veil-server-0.1.0-alpha.20-linux-arm64
 a5ca2b545c81e4f0267bc25205f01119aefb780603944ebaea6d401888c3634d  veil-server-0.1.0-alpha.20-linux-armv7

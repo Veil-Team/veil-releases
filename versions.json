@@ -1,9 +1,9 @@
 {
     "windows":  "0.1.0-alpha.20",
-    "windowsBuild":  "20261214163820-38e7958",
+    "windowsBuild":  "20261216174119-4334e9a",
     "android":  "0.1.0-alpha.20",
-    "androidCode":  28,
-    "androidBuild":  "20261214163820-38e7958",
+    "androidCode":  29,
+    "androidBuild":  "20261216174119-4334e9a",
     "entware":  "0.1.0-alpha.20",
     "entwareBuild":  "",
     "server":  "0.1.0-alpha.20",
