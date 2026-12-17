@@ -12,7 +12,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 | Windows | `0.1.0-alpha.20` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
 | Android | `0.1.0-alpha.20` (code `30`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
 | Keenetic / Entware | `0.1.0-alpha.20` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
-| Server | `0.1.0-alpha.20` | — | — |
+| Server | `0.1.0-alpha.20` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
 
 ## Release Assets (`v0.1.0-alpha.20`)
 
