@@ -1,0 +1,40 @@
+name: VirusTotal Release Scan
+
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to scan (defaults to newest release)"
+        required: false
+        type: string
+      force:
+        description: "Force re-scan even if digest marker is already present"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: virustotal-${{ github.event.release.tag_name || inputs.tag || 'latest' }}
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout release metadata
+        uses: actions/checkout@v4
+
+      - name: Scan release assets on VirusTotal and update release notes
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag || '' }}
+          FORCE_RESCAN: ${{ inputs.force && 'true' || 'false' }}
+        run: python3 .github/scripts/virustotal_release.py
