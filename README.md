@@ -32,16 +32,16 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 ## SHA256SUMS
 
 ```text
-f15002e90443f4043e5a3ad4764ce4a002e0290ed13b7b53b4792fc0f457b4ef  veil-0.1.0-beta.1-android.apk
-c08832e7784ebc2a85f6d5049706afbc5e16731bdd0e7850e50573cd1f6d187a  veil-0.1.0-beta.1-setup.exe
-5c20ec2f5cf940637bedb8ea317815d1625c18376f2a638bdd727aa268b04f72  veil-0.1.0-beta.1-win64.zip
-39a2024f13cc5e83c4d82e4caaea33f8de8289af6ff57ba9b119573141839f11  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
-600289047e55459e0e009bf23089f1e27bb6eab9c061836740e1395d330cbac7  veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk
-e0e9c3b3ebb6399816370caa68b4694cea03b6e02ad693f1cbdfca9894a4cda1  veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
-d7ad8406e7695f052c41cdb4f51b4507e31687516d95d312752cd2aafa03aef2  veil-server-0.1.0-beta.1-linux-amd64
-b7c0e5b1b6829d492400ff8099377faec21a6ade7124b8181cc28eb9c3b73c9f  veil-server-0.1.0-beta.1-linux-arm64
-d88d327db494539952250db8a0ab18ca21e80d5c909ef9554c59c318f53b2592  veil-server-0.1.0-beta.1-linux-armv7
-81bb733bdc19b14bdbbc1cfc2ee75329eb5d3db7256a3a6f85d9255fbf79df9f  veil-server-0.1.0-beta.1-win64.exe
+0a6ace4c685cf3d876bd23358d45de73a19356e24221daffa42d444683c10496  veil-0.1.0-beta.1-android.apk
+c76cb4a9162c9395498a625f154837b54f24f0bbf51c054f366aff37b502bee9  veil-0.1.0-beta.1-setup.exe
+8845e93805fa3ad31756e24790de193bcc7047cfb33fd5e776dd57085336965a  veil-0.1.0-beta.1-win64.zip
+51073098386f62e71116045e89481fbd3004d321621b3681bcb822ccaa7dbd12  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
+ff7d3d478384b0fb56eebb560e1cd3783bf8ce1ff4a2c77ef9155ea515e72535  veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk
+03c094634d69d862c5c2a5325dab1ea40588935b9ee297bc579dd01b5d81edbf  veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
+cc61a8175d70840d8e8f371b5a8709d349acfc9b46afaeb4d8b260b11fc917ca  veil-server-0.1.0-beta.1-linux-amd64
+16327e8256a1609f12df217ef1637e6864c42f4fb198eaceff2e5416b46b8098  veil-server-0.1.0-beta.1-linux-arm64
+1ca0ff2879f2d263c3379f5ce14ad63124b838f157f4703d9ffb939503d9c227  veil-server-0.1.0-beta.1-linux-armv7
+19c175358d1c0b9da824235dc208b7c8c9e03bd28ee963ccf3cc1130664d1415  veil-server-0.1.0-beta.1-win64.exe
 ```
 
 ## What's new in beta.1
@@ -55,6 +55,8 @@ First beta of the 0.1.0 line, fixing the correctness and reliability findings fr
 - **Android reliability (`core/tun`, `core/client`, `mobile`, Kotlin)**: a reassigned tunnel address is rejected until VpnService rebuilds the interface (A→B→B), publication pauses and the service requests rebuild; removing the last profile clears the saved tile request; Stop cancels an in-flight probe/start promptly; status/serverInfo timeouts become typed errors; tile-started tunnels are picked up when the app returns.
 - **Desktop & mobile UI (`ui/`)**: subscription refresh preserves edits and selection, empty/invalid `veil://` entries are rejected without evicting a working config, settings writes are serialized and drained on shutdown with unique temp files and a visible save error, stale exit-probe answers are ignored, and Linux onboarding/update UI describes the local proxy and archive install steps.
 - **Desktop Home refresh:** the desktop window keeps polling while hidden in the tray and forces a repaint when shown, so the status card and live counters no longer stay on the last hidden frame after an update's automatic reconnect.
+- **TUN Stop & Linux route preservation (`cmd/veil-core`, `core/tun`, `core/client`)**: Stop interrupts pending TUN reads before joining workers (Linux non-blocking poller/deadline and Windows event), so an idle tunnel stops without hanging; Linux `SetAddr` stages a `/32` while changing the address, preserves capture routes when re-adopting the same address and rolls back on failure; the mobile Linux build now uses the non-Android `NewFD` stub.
+- **FEC single delivery & receive fast path (`core/fec`, `docs/protocol.md`)**: the receiver remembers the last 1024 completed block IDs per session direction to suppress late repairs and duplicate delivery across paths; it skips Reed-Solomon decoding when all data shards are present, reconstructs only missing data, and reuses a bounded small `(k, r)` decoder. Wire format is unchanged.
 - **Compatibility**: `veil://` links and the wire protocol are unchanged; `veil-server` stays compatible with prior clients. The performance architecture proposals from issue #2 (goodput-based path scoring, bidirectional multipath egress, fair queues, per-path FEC and PMTU/socket batching) remain follow-up work and are not part of this beta.
 
 ## What's new in alpha.20
