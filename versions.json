@@ -1,11 +1,11 @@
 {
-    "windows":  "0.1.0-alpha.20",
-    "windowsBuild":  "20261217130945-e8cbe66",
-    "android":  "0.1.0-alpha.20",
-    "androidCode":  31,
-    "androidBuild":  "20261218125546-ec95fa5",
-    "entware":  "0.1.0-alpha.20",
+    "windows":  "0.1.0-beta.1",
+    "windowsBuild":  "20261219174540-5c687ce",
+    "android":  "0.1.0-beta.1",
+    "androidCode":  32,
+    "androidBuild":  "20261219174540-5c687ce",
+    "entware":  "0.1.0-beta.1",
     "entwareBuild":  "",
-    "server":  "0.1.0-alpha.20",
-    "serverBuild":  "20261217130945-e8cbe66"
+    "server":  "0.1.0-beta.1",
+    "serverBuild":  "20261219174540-5c687ce"
 }

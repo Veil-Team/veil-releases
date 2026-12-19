@@ -1,4 +1,4 @@
-# Veil — Android (alpha)
+# Veil — Android (beta)
 
 [Русская версия](alpha-android.ru.md)
 
@@ -7,7 +7,7 @@ Tester guide for Android 8.0+ (`arm64` / `x86_64`).
 ## Installation
 
 1. If you previously installed **alpha.2 or earlier**, uninstall it first (signing changed in `alpha.3`). Builds from **alpha.3 onward** upgrade directly in place.
-2. Download `veil-0.1.0-alpha.19-android.apk` and open it on your device.
+2. Download `veil-0.1.0-beta.1-android.apk` and open it on your device.
 3. Grant "Install unknown apps" permission when prompted by Android (Play Protect may warn that the app is not from Play Store — tap **Install anyway**).
 4. Open Veil, paste your `veil://…` link (or scan QR from desktop), and tap **Continue**.
 

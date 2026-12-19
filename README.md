@@ -2,47 +2,59 @@
 
 Public release and installer mirror for **Veil** (source code lives in a separate private repository).
 
-- **Latest release (v0.1.0-alpha.20)**: https://github.com/imsudoer/veil-releases/releases/tag/v0.1.0-alpha.20
+- **Latest release (v0.1.0-beta.1)**: https://github.com/imsudoer/veil-releases/releases/tag/v0.1.0-beta.1
 - **All releases**: https://github.com/imsudoer/veil-releases/releases
 
 ## Current Versions
 
 | Platform | Version | Guide | Translation |
 | --- | --- | --- | --- |
-| Windows | `0.1.0-alpha.20` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
-| Android | `0.1.0-alpha.20` (code `31`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
-| Keenetic / Entware | `0.1.0-alpha.20` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
-| Server | `0.1.0-alpha.20` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
+| Windows | `0.1.0-beta.1` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
+| Android | `0.1.0-beta.1` (code `32`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
+| Keenetic / Entware | `0.1.0-beta.1` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
+| Server | `0.1.0-beta.1` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
 
-## Release Assets (`v0.1.0-alpha.20`)
+## Release Assets (`v0.1.0-beta.1`)
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-alpha.20-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-android.apk) | 114.3 MB |
-| [`veil-0.1.0-alpha.20-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-setup.exe) | 25.3 MB |
-| [`veil-0.1.0-alpha.20-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-0.1.0-alpha.20-win64.zip) | 24.8 MB |
-| [`veil-core_0.1.0-alpha.20_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_aarch64-3.10.ipk) | 5.2 MB |
-| [`veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk) | 5.5 MB |
-| [`veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk) | 5.3 MB |
-| [`veil-server-0.1.0-alpha.20-linux-amd64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-server-0.1.0-alpha.20-linux-amd64) | 19.5 MB |
-| [`veil-server-0.1.0-alpha.20-linux-arm64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-server-0.1.0-alpha.20-linux-arm64) | 17.1 MB |
-| [`veil-server-0.1.0-alpha.20-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-server-0.1.0-alpha.20-linux-armv7) | 17.3 MB |
-| [`veil-server-0.1.0-alpha.20-win64.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-alpha.20/veil-server-0.1.0-alpha.20-win64.exe) | 19.7 MB |
+| [`veil-0.1.0-beta.1-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-android.apk) | 114.4 MB |
+| [`veil-0.1.0-beta.1-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-setup.exe) | 25.3 MB |
+| [`veil-0.1.0-beta.1-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-win64.zip) | 24.8 MB |
+| [`veil-core_0.1.0-beta.1_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_aarch64-3.10.ipk) | 5.2 MB |
+| [`veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk) | 5.5 MB |
+| [`veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk) | 5.3 MB |
+| [`veil-server-0.1.0-beta.1-linux-amd64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-amd64) | 19.5 MB |
+| [`veil-server-0.1.0-beta.1-linux-arm64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-arm64) | 17.1 MB |
+| [`veil-server-0.1.0-beta.1-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-armv7) | 17.3 MB |
+| [`veil-server-0.1.0-beta.1-win64.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-win64.exe) | 19.7 MB |
 
 ## SHA256SUMS
 
 ```text
-3083fa3c7ce43a2b144f4d670c7c8c145d5991a246868bbd1081faccbce7bde8  veil-0.1.0-alpha.20-android.apk
-3cadc16be041ec59d801f1a61735dfd965e002a22d08d071aadbe4214b1a50d2  veil-0.1.0-alpha.20-setup.exe
-8a9c80cd8923b8370dc9a7d1c3a0f57030d5d9587368af4441a9ca849d9973aa  veil-0.1.0-alpha.20-win64.zip
-7be0fa4d13b416ef3336765e1f05d388eceeeaa1d78115e3c528985f7ac76637  veil-core_0.1.0-alpha.20_aarch64-3.10.ipk
-ea8b9b0c3f7459387e8a3c3dcbd9949c23695a2cd9dae928a7d8592a1640ff5b  veil-core_0.1.0-alpha.20_armv7sf-k3.2.ipk
-cb0df0e65704051f43292b2a38e18864f26d94a31703e7e18ab4a4f7588c588c  veil-core_0.1.0-alpha.20_mipselsf-k3.4.ipk
-ad26ac212986ca36a3fb777b31a5ea762f237bdfc780de0e0d1641d2f7be5f1e  veil-server-0.1.0-alpha.20-linux-amd64
-b66bcc9bc756ac74ddb269017c8fd2c5d03308d2d9b7ddbd025c025db81682f4  veil-server-0.1.0-alpha.20-linux-arm64
-c3ccd8e0479bfd988b9da5bb8c609387cc802729e16eeabb9dc1a48ed84560d1  veil-server-0.1.0-alpha.20-linux-armv7
-ebe59881ba3f45f3d15571fb265df79fb5412efd722829872a89a8a5639747a4  veil-server-0.1.0-alpha.20-win64.exe
+7fff0fb0f824d4e0bfe4be7014c5f312fcfa076aea37ca44b65618358842746b  veil-0.1.0-beta.1-android.apk
+ade9aa4785017c09eab77cb368189e899048e6e99f366be48b9be28ce154e1ef  veil-0.1.0-beta.1-setup.exe
+d459ecacc6cdb1103649e0685b9bab802635074a23770ba39d693481a6e01c49  veil-0.1.0-beta.1-win64.zip
+cc45d94007fd2625b74fa75f0b548d25ab4177a3a2508e49cc7f17baec104dba  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
+acae41bb3fbdc6416d65205b5b3444b0403c75002763bfba4ed748db9e3c7fae  veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk
+5558ef23ba57174f09e8ba2d14bca893b226fb7d64e71db0290b27aa7b424ce1  veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
+6a17207121465beb6ab044a0b53119ba774e3ab0373b151db5bfb7bb4f19392d  veil-server-0.1.0-beta.1-linux-amd64
+85ae5960ef26e85d20c25fd97dc06fce97360506f5235fd9222dff8ed0eeebdc  veil-server-0.1.0-beta.1-linux-arm64
+67ccc8a350e4b85dc72fcbd71856b974d724ec996fb33bbf994995da5f9eb374  veil-server-0.1.0-beta.1-linux-armv7
+00284410f491249a1429483b8f064eec61bc06ff1317919c6375a6f8ffbf2a4c  veil-server-0.1.0-beta.1-win64.exe
 ```
+
+## What's new in beta.1
+
+First beta of the 0.1.0 line, fixing the correctness and reliability findings from issue #2.
+
+- **Telemetry controls unlocked**: the **What Veil reports** switches (master switch and Device, Connection quality, Usage, Client log, Failed starts) are now editable and honored from the next connection.
+- **Mandatory routes & shutdown (`core/route`, `cmd/veil-core`)**: a failed half-default route aborts startup and rolls back applied rows; background route refresh is cancelled and waited for before teardown, cannot reinstall rows after `Close`, follows the current interface/gateway, and verifies rows still present in the OS table; Linux `Take` adopts only matching routes and preserves conflicting ones.
+- **Resolver & proxy lifecycle (`core/router`, `core/split`, `cmd/veil-core`)**: the first domain pass computes retry delay from pending names and honours the run context; proxy startup hands the probe session to the manager only after all fallible setup, so a failed start no longer leaks a session.
+- **Server usage & CI (`core/server`, `cmd/veil-server`, `.github/workflows/linux-release.yml`)**: concurrent usage saves serialize snapshot-to-file replacement and shutdown waits for traffic handlers and the flush loop before the final save; Linux release upload no longer uses secrets directly in a workflow `if:` condition.
+- **Android reliability (`core/tun`, `core/client`, `mobile`, Kotlin)**: a reassigned tunnel address is rejected until VpnService rebuilds the interface (A→B→B), publication pauses and the service requests rebuild; removing the last profile clears the saved tile request; Stop cancels an in-flight probe/start promptly; status/serverInfo timeouts become typed errors; tile-started tunnels are picked up when the app returns.
+- **Desktop & mobile UI (`ui/`)**: subscription refresh preserves edits and selection, empty/invalid `veil://` entries are rejected without evicting a working config, settings writes are serialized and drained on shutdown with unique temp files and a visible save error, stale exit-probe answers are ignored, and Linux onboarding/update UI describes the local proxy and archive install steps.
+- **Compatibility**: `veil://` links and the wire protocol are unchanged; `veil-server` stays compatible with prior clients. The performance architecture proposals from issue #2 (goodput-based path scoring, bidirectional multipath egress, fair queues, per-path FEC and PMTU/socket batching) remain follow-up work and are not part of this beta.
 
 ## What's new in alpha.20
 

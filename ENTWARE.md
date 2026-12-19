@@ -15,14 +15,14 @@ The package ships `/opt/bin/veil-core`, `/opt/bin/veil` (an interactive setup & 
 ```sh
 opkg update
 opkg install ca-bundle
-opkg install /tmp/veil-core_0.1.0-alpha.19_mipselsf-k3.4.ipk
+opkg install /tmp/veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
 ```
 
 `mipselsf-k3.4` targets MT7621 devices (Keenetic Giga, Ultra KN-1810, Viva, Hero, Hopper); `aarch64-3.10` targets ARM64 models (Peak, Ultra KN-1811, Titan, Challenger SE); `armv7sf-k3.2` targets ARMv7 models (Skipper, Duo, Hero 4G+). All three architectures are built automatically by `tool\package-alpha.ps1`. Build a single package manually via:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File tool\package-entware.ps1 `
-  -Version 0.1.0-alpha.19 -Arch aarch64-3.10 -Goarch arm64
+  -Version 0.1.0-beta.1 -Arch aarch64-3.10 -Goarch arm64
 ```
 
 (`-Arch` selects the Entware feed, `-Goarch`/`-Gomips`/`-Goarm` select Go targets: `mipselsf-k3.4` -> `mipsle`/`softfloat`, `aarch64-3.10` -> `arm64`, `armv7sf-k3.2` -> `arm`/`7`. The script verifies the ELF `e_machine` header before packing.)

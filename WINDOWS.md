@@ -1,4 +1,4 @@
-# Veil — Windows (alpha)
+# Veil — Windows (beta)
 
 [Русская версия](alpha-windows.ru.md)
 
@@ -6,12 +6,12 @@ Tester guide for Windows 10/11 x64.
 
 ## Installation
 
-1. Download `veil-0.1.0-alpha.19-setup.exe` and run it. It installs per-user (no administrator privileges required): binaries live in `%LOCALAPPDATA%\Veil`, profiles and settings live in `%APPDATA%\veil`. Installing over a previous build keeps all servers and settings intact.
+1. Download `veil-0.1.0-beta.1-setup.exe` and run it. It installs per-user (no administrator privileges required): binaries live in `%LOCALAPPDATA%\Veil`, profiles and settings live in `%APPDATA%\veil`. Installing over a previous build keeps all servers and settings intact.
 2. Choose Start menu / desktop shortcut options and auto-launch on close.
 3. Windows SmartScreen may show "Windows protected your PC" on unsigned alpha builds — click **More info -> Run anyway**.
 4. Launch Veil and paste your `veil://…` link (or subscription URL) into the setup flow, then click **Continue**.
 
-Portable alternative: extract `veil-0.1.0-alpha.19-win64.zip` into its own folder (for example `C:\Veil`) and run `veil_ui.exe`. Keep `veil-core.exe` and `wintun.dll` next to it.
+Portable alternative: extract `veil-0.1.0-beta.1-win64.zip` into its own folder (for example `C:\Veil`) and run `veil_ui.exe`. Keep `veil-core.exe` and `wintun.dll` next to it.
 
 Uninstall via **Start -> Uninstall Veil** (or Windows **Settings -> Apps**). The uninstaller gracefully shuts down a tray-hidden client, restores any system proxy setting, and optionally removes `%APPDATA%\veil` if "Also delete my profiles, settings and logs" is checked.
 
