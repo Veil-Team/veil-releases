@@ -32,7 +32,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 ## SHA256SUMS
 
 ```text
-b9d0b9ff6a85cfbb48fcf01c023f053d9f80286873028694924bed86c41c1bc4  veil-0.1.0-beta.1-android.apk
+1a28c533ce6270aff465ff9a1ef38b22683b9f89cd5a35803fa6dc1fa09201f5  veil-0.1.0-beta.1-android.apk
 025dcc3c05c209147f523d3fad67b83d1b747e017e2d6df4c955b6f447087047  veil-0.1.0-beta.1-setup.exe
 95a05bde0f94db561a41eafb273dacf4ff9576c276d2ef289806fcd6680bc40e  veil-0.1.0-beta.1-win64.zip
 dcda39d3fa89772714958fb188db88dee4700636d7317a45135b0edebcf7866b  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
