@@ -18,7 +18,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-beta.1-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-android.apk) | 114.4 MB |
+| [`veil-0.1.0-beta.1-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-android.apk) | 115.5 MB |
 | [`veil-0.1.0-beta.1-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-setup.exe) | 25.3 MB |
 | [`veil-0.1.0-beta.1-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-win64.zip) | 24.8 MB |
 | [`veil-core_0.1.0-beta.1_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_aarch64-3.10.ipk) | 5.2 MB |
@@ -32,7 +32,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 ## SHA256SUMS
 
 ```text
-a5cd00e9c0b7b7793597bc3e53d018ec66ae4da4d3ae03358ee6035dfc19b0f4  veil-0.1.0-beta.1-android.apk
+b9d0b9ff6a85cfbb48fcf01c023f053d9f80286873028694924bed86c41c1bc4  veil-0.1.0-beta.1-android.apk
 025dcc3c05c209147f523d3fad67b83d1b747e017e2d6df4c955b6f447087047  veil-0.1.0-beta.1-setup.exe
 95a05bde0f94db561a41eafb273dacf4ff9576c276d2ef289806fcd6680bc40e  veil-0.1.0-beta.1-win64.zip
 dcda39d3fa89772714958fb188db88dee4700636d7317a45135b0edebcf7866b  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
@@ -48,6 +48,7 @@ db2101f11b3fd8546ed72a551e78e6180e14051a5d2edb42808b808031110a85  veil-server-0.
 
 First beta of the 0.1.0 line, fixing the correctness and reliability findings from issue #2.
 
+- **TV mode and local connection (`ui/`, Android APK)**: the same APK now detects Android TV / large landscape screens without touch and offers a one-time phone-or-TV choice. TV mode adds a D-pad-first 1920×1080 interface with Home, Servers, Rules and the full Settings set, plus a local Wi-Fi page (`QR` on the TV, paste `veil://` link or subscription URL on the phone) for adding a server without typing with the remote. Regular phones never see the TV switch; desktop builds are unchanged.
 - **Telemetry controls unlocked**: the **What Veil reports** switches (master switch and Device, Connection quality, Usage, Client log, Failed starts) are now editable and honored from the next connection.
 - **Mandatory routes & shutdown (`core/route`, `cmd/veil-core`)**: a failed half-default route aborts startup and rolls back applied rows; background route refresh is cancelled and waited for before teardown, cannot reinstall rows after `Close`, follows the current interface/gateway, and verifies rows still present in the OS table; Linux `Take` adopts only matching routes and preserves conflicting ones.
 - **Resolver & proxy lifecycle (`core/router`, `core/split`, `cmd/veil-core`)**: the first domain pass computes retry delay from pending names and honours the run context; proxy startup hands the probe session to the manager only after all fallible setup, so a failed start no longer leaks a session.
