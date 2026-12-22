@@ -1,11 +1,11 @@
 {
     "windows":  "0.1.0-beta.1",
-    "windowsBuild":  "20261220141454-3bda901",
+    "windowsBuild":  "20261222021453-ac130c9",
     "android":  "0.1.0-beta.1",
     "androidCode":  32,
-    "androidBuild":  "20261221202814-80412f7",
+    "androidBuild":  "20261222021453-ac130c9",
     "entware":  "0.1.0-beta.1",
     "entwareBuild":  "",
     "server":  "0.1.0-beta.1",
-    "serverBuild":  "20261220141454-3bda901"
+    "serverBuild":  "20261222021453-ac130c9"
 }

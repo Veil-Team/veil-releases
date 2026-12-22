@@ -18,7 +18,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-beta.1-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-android.apk) | 115.5 MB |
+| [`veil-0.1.0-beta.1-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-android.apk) | 115.6 MB |
 | [`veil-0.1.0-beta.1-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-setup.exe) | 25.3 MB |
 | [`veil-0.1.0-beta.1-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-win64.zip) | 24.8 MB |
 | [`veil-core_0.1.0-beta.1_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_aarch64-3.10.ipk) | 5.2 MB |
@@ -26,22 +26,22 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 | [`veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk) | 5.3 MB |
 | [`veil-server-0.1.0-beta.1-linux-amd64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-amd64) | 19.5 MB |
 | [`veil-server-0.1.0-beta.1-linux-arm64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-arm64) | 17.1 MB |
-| [`veil-server-0.1.0-beta.1-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-armv7) | 17.3 MB |
+| [`veil-server-0.1.0-beta.1-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-armv7) | 17.4 MB |
 | [`veil-server-0.1.0-beta.1-win64.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-win64.exe) | 19.7 MB |
 
 ## SHA256SUMS
 
 ```text
-1a28c533ce6270aff465ff9a1ef38b22683b9f89cd5a35803fa6dc1fa09201f5  veil-0.1.0-beta.1-android.apk
-025dcc3c05c209147f523d3fad67b83d1b747e017e2d6df4c955b6f447087047  veil-0.1.0-beta.1-setup.exe
-95a05bde0f94db561a41eafb273dacf4ff9576c276d2ef289806fcd6680bc40e  veil-0.1.0-beta.1-win64.zip
-dcda39d3fa89772714958fb188db88dee4700636d7317a45135b0edebcf7866b  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
-d83b67dcc83736f53c2816000480487ef30a2b7198ee508c1fa8c88db8c2103c  veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk
-8e498587626004e3cb538cf75939e4409f30c4ce368fec98ccc7cefd938a7895  veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
-85039adfc1627ba5f4aa7e9709550898dbe336fb594c2ec45218c0176626ea99  veil-server-0.1.0-beta.1-linux-amd64
-db2101f11b3fd8546ed72a551e78e6180e14051a5d2edb42808b808031110a85  veil-server-0.1.0-beta.1-linux-arm64
-1dc087ce8a9e79c7bd1686bec477072fedb6b1458a72f154a2dc0c5cb8909c48  veil-server-0.1.0-beta.1-linux-armv7
-920c31ab5193f794a523ec7b01e485db95f5abfa1c0a5ba4544a7faa43a589a4  veil-server-0.1.0-beta.1-win64.exe
+fcd1091535a2bd9b36b12a264eb9b9b6c9500ebb7922966c542edbeedc9f64c2  veil-0.1.0-beta.1-android.apk
+4fd2a83f3a8fe33e952d4472f0deb2d19d3a0a810860ed158c62462b2b430dfe  veil-0.1.0-beta.1-setup.exe
+e8167bf516a6b03bc90b4563ca9c8bcdf6138f6bfc17ee54ba04fa4a3ce7c75e  veil-0.1.0-beta.1-win64.zip
+5199663ddd68e8b069658f8744dc780fca53431d40e405a29151989abf918a46  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
+aab10a3b63445404c8528a0812969788c8a01fecfd06e36471bffae830cabfb4  veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk
+3aa51cbf52106a5ea9b045b91e4ffa17d2d65b9d64a0693c0864df0cd6d5ad21  veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
+cf8a01ff8c866462e908e41e2c090cad7e194264725f3730c9bf9986e8466527  veil-server-0.1.0-beta.1-linux-amd64
+8d3d41beeafb14115a6214ba11e550fb602491faef6a01d4713a224d13898ed8  veil-server-0.1.0-beta.1-linux-arm64
+a5a2fe3dde999c11a43994d0856f1e19fc713c8a138dc967b8bca9a0b5dbc156  veil-server-0.1.0-beta.1-linux-armv7
+36b5ff7d9123ad5dd12b2dfc4ed950b8b1209df7e1844916b9d7a9c2b95902dc  veil-server-0.1.0-beta.1-win64.exe
 ```
 
 ## What's new in beta.1
@@ -60,6 +60,10 @@ First beta of the 0.1.0 line, fixing the correctness and reliability findings fr
 - **FEC single delivery & receive fast path (`core/fec`, `docs/protocol.md`)**: the receiver remembers the last 1024 completed block IDs per session direction to suppress late repairs and duplicate delivery across paths; it skips Reed-Solomon decoding when all data shards are present, reconstructs only missing data, and reuses a bounded small `(k, r)` decoder. Wire format is unchanged.
 - **TCP frame limits & shutdown (`core/transport/tcp.go`)**: stream frames are capped at 65535 bytes so a 65536-byte payload can no longer wrap the two-byte length to zero; a failed write retires the stream instead of letting the next frame complete a partial one; `Close` interrupts a blocked peer write without waiting for the frame mutex, and concurrent client sends are serialized and reject use after close.
 - **WebSocket final batch drain (`core/transport/wsclient.go`)**: when a queued packed message and connection shutdown are ready together, `Recv` splits the final message into individual frames in both select branches instead of returning the packed container as one frame; wire format and batch negotiation are unchanged.
+- **Bounded bulk pacing admission (PR #10, `core/pacing`, `core/server`, `core/client`, `core/fec`)**: pacing now admits bulk IP traffic with real token-bucket credit only. A complete IP/FEC batch is refused before sealing when credit cannot be acquired within 10 ms; packets whose service time exceeds 10 ms use immediate admission only. Refused reservations create no debt, burst sizing derives from the configured rate and a full encoded MTU batch (at least 32 KiB, capped at 256 KiB), and an unchanged rate policy no longer replenishes the bucket on reload. `PacingDrops` counters are exposed in client and server statistics. Wire format is unchanged.
+- **Server peer sender isolation (`core/server/outbox.go`, `core/server/server.go`)**: direct-TCP and paced peers send through per-peer bounded queues with separate data and priority control lanes (512 KiB per peer, 32 MiB global budget, idle workers retired), so one slow or stalled TCP peer or paced admission wait cannot block the shared TUN read loop or the TCP listener. Paced WSS control frames keep `TypeBatch`/`EnableBatch` ordering. Drops are counted in `QueueDrops`. Wire format is unchanged.
+- **WebSocket queue latency under loss (issue #9, `core/transport`)**: small frames up to 512 B (probes, ACKs and other latency-sensitive datagrams) use a priority lane ahead of bulk frames; the bulk, control and small queue sizes stay below the 2048-counter replay window so priority bypass cannot trip replay protection. Linux WebSocket sockets set `TCP_NOTSENT_LOWAT` to 4 KiB, and coalescing adapts between 8 and 48 KiB. In lab runs app p95 latency dropped from 654–1411 ms to 240–325 ms and p99 from ~2 s to 279–380 ms, probe loss from 27–28% to 0, with comparable goodput. Wire format and batch negotiation are unchanged.
+- **Client direct-TCP send isolation (`core/transport/tcp.go`)**: `TCPConn` now uses bounded non-blocking data and priority control queues (1536 + 128 entries, both below the 2048 replay window) with a single writer goroutine. `Send` and `SendPriority` no longer block the shared TUN/proxy loop, control frames safely overtake bulk frames, overflow is bounded and counted in `Dropped()`, a write failure closes the socket and surfaces through `Recv`, and `Close` wakes the writer and waits for it to exit. Wire framing is unchanged.
 - **Compatibility**: `veil://` links and the wire protocol are unchanged; `veil-server` stays compatible with prior clients. The performance architecture proposals from issue #2 (goodput-based path scoring, bidirectional multipath egress, fair queues, per-path FEC and PMTU/socket batching) remain follow-up work and are not part of this beta.
 
 ## What's new in alpha.20
