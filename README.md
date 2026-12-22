@@ -10,7 +10,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 | Platform | Version | Guide | Translation |
 | --- | --- | --- | --- |
 | Windows | `0.1.0-beta.1` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
-| Android | `0.1.0-beta.1` (code `32`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
+| Android | `0.1.0-beta.1` (code `33`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
 | Keenetic / Entware | `0.1.0-beta.1` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
 | Server | `0.1.0-beta.1` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
 
@@ -32,16 +32,16 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 ## SHA256SUMS
 
 ```text
-fcd1091535a2bd9b36b12a264eb9b9b6c9500ebb7922966c542edbeedc9f64c2  veil-0.1.0-beta.1-android.apk
-4fd2a83f3a8fe33e952d4472f0deb2d19d3a0a810860ed158c62462b2b430dfe  veil-0.1.0-beta.1-setup.exe
-e8167bf516a6b03bc90b4563ca9c8bcdf6138f6bfc17ee54ba04fa4a3ce7c75e  veil-0.1.0-beta.1-win64.zip
-5199663ddd68e8b069658f8744dc780fca53431d40e405a29151989abf918a46  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
-aab10a3b63445404c8528a0812969788c8a01fecfd06e36471bffae830cabfb4  veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk
-3aa51cbf52106a5ea9b045b91e4ffa17d2d65b9d64a0693c0864df0cd6d5ad21  veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
-cf8a01ff8c866462e908e41e2c090cad7e194264725f3730c9bf9986e8466527  veil-server-0.1.0-beta.1-linux-amd64
-8d3d41beeafb14115a6214ba11e550fb602491faef6a01d4713a224d13898ed8  veil-server-0.1.0-beta.1-linux-arm64
-a5a2fe3dde999c11a43994d0856f1e19fc713c8a138dc967b8bca9a0b5dbc156  veil-server-0.1.0-beta.1-linux-armv7
-36b5ff7d9123ad5dd12b2dfc4ed950b8b1209df7e1844916b9d7a9c2b95902dc  veil-server-0.1.0-beta.1-win64.exe
+6a0b4812f10023b8e7c1e1225f68f792e8bb37f9be3b7c32f408a3e0ddec9d39  veil-0.1.0-beta.1-android.apk
+3f68725508aab12bd9a39d283b17ebed3266c9d426c89436587ce5d29ff20e37  veil-0.1.0-beta.1-setup.exe
+3750f9341549b4cefce3b0d58e2421b6d85c3b45ea8b7270d7750a75d02fbc6b  veil-0.1.0-beta.1-win64.zip
+f2226550fdcee2430cdfa789201136ef6065c29dedf202878f13c2efb8142837  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
+cef6c93ad4a3eca9b19000f56f4758f5f5e2988b81484e1b96584d2e0b82e8e5  veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk
+2f9cf7fc6f27c68f66503855d9c7e0445b400ac97900c5001fda7fe8577046ec  veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
+913804a7919007ceb2af02746f90ad4eac2d41d444e779bb509c1596fbc69957  veil-server-0.1.0-beta.1-linux-amd64
+0a66a1bcfa445580461cfffdbaa2fa3dfb721faacbbd31e440c75693a127bee3  veil-server-0.1.0-beta.1-linux-arm64
+0de72c982eeac14680aee02eebefabaab851bd1d8659688d5aef1cdd985c053b  veil-server-0.1.0-beta.1-linux-armv7
+a855257f43a412a62dea2da61b7129d8c342353872eb26aaa753bc581b690bab  veil-server-0.1.0-beta.1-win64.exe
 ```
 
 ## What's new in beta.1
@@ -64,6 +64,8 @@ First beta of the 0.1.0 line, fixing the correctness and reliability findings fr
 - **Server peer sender isolation (`core/server/outbox.go`, `core/server/server.go`)**: direct-TCP and paced peers send through per-peer bounded queues with separate data and priority control lanes (512 KiB per peer, 32 MiB global budget, idle workers retired), so one slow or stalled TCP peer or paced admission wait cannot block the shared TUN read loop or the TCP listener. Paced WSS control frames keep `TypeBatch`/`EnableBatch` ordering. Drops are counted in `QueueDrops`. Wire format is unchanged.
 - **WebSocket queue latency under loss (issue #9, `core/transport`)**: small frames up to 512 B (probes, ACKs and other latency-sensitive datagrams) use a priority lane ahead of bulk frames; the bulk, control and small queue sizes stay below the 2048-counter replay window so priority bypass cannot trip replay protection. Linux WebSocket sockets set `TCP_NOTSENT_LOWAT` to 4 KiB, and coalescing adapts between 8 and 48 KiB. In lab runs app p95 latency dropped from 654–1411 ms to 240–325 ms and p99 from ~2 s to 279–380 ms, probe loss from 27–28% to 0, with comparable goodput. Wire format and batch negotiation are unchanged.
 - **Client direct-TCP send isolation (`core/transport/tcp.go`)**: `TCPConn` now uses bounded non-blocking data and priority control queues (1536 + 128 entries, both below the 2048 replay window) with a single writer goroutine. `Send` and `SendPriority` no longer block the shared TUN/proxy loop, control frames safely overtake bulk frames, overflow is bounded and counted in `Dropped()`, a write failure closes the socket and surfaces through `Recv`, and `Close` wakes the writer and waits for it to exit. Wire framing is unchanged.
+- **VK Teams TURN guest budget & refresh (`core/vk`, `core/linkcfg`, `core/transport`)**: only guest registrations accepted by VK (guest `token`/`sn` returned) now count against the 20-per-10-minute budget; local dial failures, timeouts and cancellation before acceptance no longer burn budget or lock TURN out. TURN auth rejection (STUN 401/403) is exposed as typed `ErrTURNAuth` and is now the only case that drops cached VK Teams credentials and retries once with a fresh guest; unreachable relays/timeouts reuse cached relay credentials and are still ranked as bad relays. Context cancellation cannot mutate budget state. Wire format is unchanged.
+- **Elevated relaunch handoff (`ui/windows/runner`)**: "Restart as administrator" now launches the elevated process with `--relaunch`; it waits up to 30 s for the old instance to release `Local\Veil.Client` and take over cleanly instead of broadcasting activation and exiting while the old window closes. An explicit relaunch forces the elevated window visible even when "Start minimized to tray" is enabled; normal second-launch behavior still activates the running window. Added native instance-lock tests and `ui/tool/smoke-relaunch.ps1`.
 - **Compatibility**: `veil://` links and the wire protocol are unchanged; `veil-server` stays compatible with prior clients. The performance architecture proposals from issue #2 (goodput-based path scoring, bidirectional multipath egress, fair queues, per-path FEC and PMTU/socket batching) remain follow-up work and are not part of this beta.
 
 ## What's new in alpha.20
