@@ -2,47 +2,61 @@
 
 Public release and installer mirror for **Veil** (source code lives in a separate private repository).
 
-- **Latest release (v0.1.0-beta.1)**: https://github.com/imsudoer/veil-releases/releases/tag/v0.1.0-beta.1
+- **Latest release (v0.1.0-beta.2)**: https://github.com/imsudoer/veil-releases/releases/tag/v0.1.0-beta.2
 - **All releases**: https://github.com/imsudoer/veil-releases/releases
 
 ## Current Versions
 
 | Platform | Version | Guide | Translation |
 | --- | --- | --- | --- |
-| Windows | `0.1.0-beta.1` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
-| Android | `0.1.0-beta.1` (code `33`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
-| Keenetic / Entware | `0.1.0-beta.1` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
-| Server | `0.1.0-beta.1` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
+| Windows | `0.1.0-beta.2` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
+| Android | `0.1.0-beta.2` (code `34`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
+| Keenetic / Entware | `0.1.0-beta.2` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
+| Server | `0.1.0-beta.2` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
 
-## Release Assets (`v0.1.0-beta.1`)
+## Release Assets (`v0.1.0-beta.2`)
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-beta.1-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-android.apk) | 115.6 MB |
-| [`veil-0.1.0-beta.1-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-setup.exe) | 25.3 MB |
-| [`veil-0.1.0-beta.1-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-0.1.0-beta.1-win64.zip) | 24.8 MB |
-| [`veil-core_0.1.0-beta.1_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_aarch64-3.10.ipk) | 5.2 MB |
-| [`veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk) | 5.5 MB |
-| [`veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk) | 5.3 MB |
-| [`veil-server-0.1.0-beta.1-linux-amd64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-amd64) | 19.5 MB |
-| [`veil-server-0.1.0-beta.1-linux-arm64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-arm64) | 17.1 MB |
-| [`veil-server-0.1.0-beta.1-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-linux-armv7) | 17.4 MB |
-| [`veil-server-0.1.0-beta.1-win64.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.1/veil-server-0.1.0-beta.1-win64.exe) | 19.7 MB |
+| [`veil-0.1.0-beta.2-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-android.apk) | 115.9 MB |
+| [`veil-0.1.0-beta.2-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-setup.exe) | 25.5 MB |
+| [`veil-0.1.0-beta.2-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-win64.zip) | 25 MB |
+| [`veil-core_0.1.0-beta.2_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_aarch64-3.10.ipk) | 5.3 MB |
+| [`veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk) | 5.6 MB |
+| [`veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk) | 5.4 MB |
+| [`veil-server-0.1.0-beta.2-linux-amd64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-amd64) | 19.6 MB |
+| [`veil-server-0.1.0-beta.2-linux-arm64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-arm64) | 17.2 MB |
+| [`veil-server-0.1.0-beta.2-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-armv7) | 17.4 MB |
+| [`veil-server-0.1.0-beta.2-win64.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-win64.exe) | 19.8 MB |
 
 ## SHA256SUMS
 
 ```text
-6a0b4812f10023b8e7c1e1225f68f792e8bb37f9be3b7c32f408a3e0ddec9d39  veil-0.1.0-beta.1-android.apk
-3f68725508aab12bd9a39d283b17ebed3266c9d426c89436587ce5d29ff20e37  veil-0.1.0-beta.1-setup.exe
-3750f9341549b4cefce3b0d58e2421b6d85c3b45ea8b7270d7750a75d02fbc6b  veil-0.1.0-beta.1-win64.zip
-f2226550fdcee2430cdfa789201136ef6065c29dedf202878f13c2efb8142837  veil-core_0.1.0-beta.1_aarch64-3.10.ipk
-cef6c93ad4a3eca9b19000f56f4758f5f5e2988b81484e1b96584d2e0b82e8e5  veil-core_0.1.0-beta.1_armv7sf-k3.2.ipk
-2f9cf7fc6f27c68f66503855d9c7e0445b400ac97900c5001fda7fe8577046ec  veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
-913804a7919007ceb2af02746f90ad4eac2d41d444e779bb509c1596fbc69957  veil-server-0.1.0-beta.1-linux-amd64
-0a66a1bcfa445580461cfffdbaa2fa3dfb721faacbbd31e440c75693a127bee3  veil-server-0.1.0-beta.1-linux-arm64
-0de72c982eeac14680aee02eebefabaab851bd1d8659688d5aef1cdd985c053b  veil-server-0.1.0-beta.1-linux-armv7
-a855257f43a412a62dea2da61b7129d8c342353872eb26aaa753bc581b690bab  veil-server-0.1.0-beta.1-win64.exe
+85f330dc28140297af2d308f4ca8ad9b0924670e58bb467e74e6c163aa9d97f1  veil-0.1.0-beta.2-android.apk
+d6c28aa64b0c64934b0b069fb2fa6a3caf1f7e9d143974d2227624f888fc8b33  veil-0.1.0-beta.2-setup.exe
+0a313882142e4b1e64670a54f233751e195c99e67da3230855331ad38319b89d  veil-0.1.0-beta.2-win64.zip
+807610ce12af205e77f6ce18ce7c6cff410607382c07a4707831829b3ca9491b  veil-core_0.1.0-beta.2_aarch64-3.10.ipk
+7af825e3ba44f5805ef03e45ee041f15b75e72e84f896b9a1c8805b08577b2af  veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk
+18f1c8f11a217aec6cf5ef04ac7054904d68dd6b208591e0ac479a84bfb0c6b0  veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk
+9cc612766e2dc1b68e1ac5c1d0e893b2de989525f43731a87d232517e985e709  veil-server-0.1.0-beta.2-linux-amd64
+50e9fde8d01304c560a945bd66dbe1a3ebc4e34f9ebc53aaef026459266c49fd  veil-server-0.1.0-beta.2-linux-arm64
+d69bc8953d079e5346653799a3fb839c04bce69afcb3837ab95416e1e9b33d7a  veil-server-0.1.0-beta.2-linux-armv7
+28167ff91c4b24522f400d9826b126bd6318765fe81a28e7df5b5d028e160ee0  veil-server-0.1.0-beta.2-win64.exe
 ```
+
+## What's new in beta.2
+
+Performance, resilience and Windows diagnostics release. `veil://` links and wire format are unchanged; `veil-server` stays compatible with prior clients.
+
+- **Faster and more reliable startup (`core/client`, `cmd/veil-core`, `mobile`, `core/linkcfg`)**: the initial TUN/proxy/mobile probe now retries transient failures for up to 20 s with jittered backoff (cancellation and permanent errors stop at once), all raceable transports participate regardless of adjacency in the chain, and concurrent same-address handshakes no longer consume extra device slots.
+- **Non-blocking multipath setup (`core/client`)**: the primary session is published immediately after its handshake; standby transports and extra TURN channels dial asynchronously in a bounded pool with per-path timeouts, late results are discarded on close, and `ReadLoop`/watchdog pick up newly added paths dynamically.
+- **Bidirectional multipath downloads (`core/server`, `core/egress`)**: a bounded per-peer flow-affinity table maps TUN replies back to the path their request arrived on (reverse 5-tuple, TTL/LRU, per-peer and global caps, cleanup with the session); unknown, ICMP, fragmented or stale flows fall back to the active path.
+- **Fast reconnect after sleep and network changes (`core/netwatch`, `cmd/veil-core`)**: a Windows watcher reacts to suspend/resume, uplink/gateway changes, local address/interface changes and connectivity hints, refreshes the uplink bind and triggers an immediate hard reconnect in both TUN and proxy modes, debounced to avoid storms.
+- **TURN/VK Teams credential warming (`core/vk`, `core/linkcfg`, `core/client`)**: credentials are prefetched in the background with single-flight per key and a separate bounded timeout, refreshed near expiry while keeping the last good value, and extra TURN channels prefer the relay that already proved itself for the primary channel.
+- **Per-path FEC and capacity-aware spread (`core/fec`, `core/client`, `core/server`, `docs/protocol.md`)**: each path owns its own FEC codec/controller and loss feedback with globally unique block IDs (wire header unchanged); reliable stream paths stay at parity 0. Spread weights now include measured capacity and queueing delay, a bounded probing share for new paths, EWMA decay and weight hysteresis; `PathInfo` exposes `MinRTT`, `QueueDelay`, `Capacity` and `Parity`.
+- **Packet-path CPU and latency (`core/transport`, `core/client`)**: h2/quic/tcp stream writes are batched/coalesced with control priority and unchanged framing, `Recv` skips timers when data is queued and pools timers, WebSocket read buffers are pooled/reused, and the client-wide inbound `dispatchMu` serialization is removed (handlers must be concurrency-safe; built-in observers, TUN and gVisor paths are).
+- **Windows self-diagnostics and safe auto-repair (`core/diag`, `cmd/veil-core`, sidecar, Settings)**: `veil-core diagnose` checks adapters/gateway, system vs public DNS, direct TCP reachability to server endpoints, Veil-owned stale state (proxy/kill-switch snapshots, orphaned routes/adapters) and system proxy conflicts; `-repair` fixes only Veil-owned leftovers and never changes system DNS or foreign firewall rules. The same report is available from the sidecar `diagnose` method and a Windows-only **Diagnostics** card in Settings.
+- **Clearer connection errors (`ui/`)**: Home shows a short connection failure under the Connect button while per-transport details remain in the log.
 
 ## What's new in beta.1
 

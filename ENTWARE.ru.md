@@ -21,14 +21,14 @@ opkg. Ставится в `/opt`, данных `%APPDATA%`/`ui.json` не кас
 ```sh
 opkg update
 opkg install ca-bundle
-opkg install /tmp/veil-core_0.1.0-beta.1_mipselsf-k3.4.ipk
+opkg install /tmp/veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk
 ```
 
 `mipselsf-k3.4` — архитектура MT7621 (Keenetic Giga, Ultra KN-1810, Viva, Hero, Hopper); `aarch64-3.10` — ARM64-модели (Peak, Ultra KN-1811, Titan, Challenger SE); `armv7sf-k3.2` — ARMv7-модели (Skipper, Duo, Hero 4G+). Все три архива собираются автоматически вместе с клиентскими релизами через `tool\package-alpha.ps1`. Сборка одной архитектуры вручную:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File tool\package-entware.ps1 `
-  -Version 0.1.0-beta.1 -Arch aarch64-3.10 -Goarch arm64
+  -Version 0.1.0-beta.2 -Arch aarch64-3.10 -Goarch arm64
 ```
 
 (`-Arch` — это фид Entware, в который целится пакет, `-Goarch`/`-Gomips`/`-Goarm` — цели
