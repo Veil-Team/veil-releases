@@ -30,7 +30,7 @@ One `veil://…` link can be used simultaneously across multiple devices (up to 
 
 ## Updates & Stealth Settings
 
-- **Auto-updates**: Veil checks `imsudoer/veil-releases` on startup and periodically (configured under **Settings -> Updates**). When a newer release is available, Veil offers **Download & install** (verifies SHA-256 and runs a silent in-place upgrade that preserves your active tunnel), **Later**, or **Skip version**.
+- **Auto-updates**: Veil checks `Veil-Team/veil-releases` on startup and periodically (configured under **Settings -> Updates**). When a newer release is available, Veil offers **Download & install** (verifies SHA-256 and runs a silent in-place upgrade that preserves your active tunnel), **Later**, or **Skip version**.
 - **Routing (`Rules` tab & `Home`)**: switch between **Rule** and **Global** routing, toggle one-tap country direct bypass (e.g. `.ru` + GeoIP/GeoSite), inspect **Self-learned routes** (`AdaptiveStore` promotes failing direct sites to tunnel automatically), and toggle built-in ad blocking.
 - **Anti-DPI Stealth Level (`Settings -> Protocol`)**: pick **Light (speed)**, **Balanced**, or **Maximum** (or tune `obfs=stealth`, `preamble=auto|junk`, `shape=browse|call`, `spread_mode=auto`, and `fec` individually).
 - **Whitelist TURN Fallback (`Settings -> VK account`, VK Teams & Telemost)**: if anonymous VK calls are blocked (`error_code 960/9005`) and no VK account is signed in, Veil automatically falls back to anonymous **VK Teams** guest TURN (`vkteams`) without needing an account or call URL. You can also sign in under **Settings -> VK account** (or use open **Yandex Telemost** links `telemost.yandex.ru/j/...` in `vkh` / `-telemost`).

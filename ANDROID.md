@@ -24,7 +24,7 @@ One `veil://…` link supports up to 8 simultaneous devices (`alpha.6+`). On des
 
 ## Auto-Updates, Routing & DPI Stealth
 
-- **Auto-updates**: Veil checks `imsudoer/veil-releases` automatically (configured under **Settings -> Updates**), verifies SHA-256 checksums against `SHA256SUMS`, and launches Android's system package installer (`Install unknown apps` prompted on first self-update).
+- **Auto-updates**: Veil checks `Veil-Team/veil-releases` automatically (configured under **Settings -> Updates**), verifies SHA-256 checksums against `SHA256SUMS`, and launches Android's system package installer (`Install unknown apps` prompted on first self-update).
 - **Routing & Rules**: full parity with desktop — switch between **Rule | Global** mode, enable one-tap **Bypass country direct** (`RU` / `BY` / `KZ` via GeoIP/GeoSite), turn on **Adaptive self-learning**, toggle **Block ads**, update `geoip.dat` / `geosite.dat` over the tunnel, and pick **Direct**, **Proxy**, or **Block** per service.
 - **Anti-DPI Stealth Level (`Settings -> Protocol`)**: pick **Light**, **Balanced**, or **Maximum** presets (`obfs=stealth`, randomized `auto`/`junk` preambles, cover shaping, and multipath spread control).
 - **Whitelist TURN Fallback (`Settings -> VK account`, VK Teams & Telemost)**: when an existing link hits VK's anonymous-call block (`960/9005`) without a signed-in VK account, Veil automatically falls back to anonymous **VK Teams** guest TURN (`vkteams`). You can still sign into VK under **Settings -> VK account** (in-app WebView or cookies/token import, exportable to routers) or use open **Yandex Telemost** links (`telemost.yandex.ru/j/...` in `vkh`).

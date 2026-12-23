@@ -10,7 +10,7 @@ Client installation guides: [WINDOWS.md](WINDOWS.md), [ANDROID.md](ANDROID.md), 
 ## 0. Short version
 
 ```sh
-# 1. server binary from GitHub Releases (https://github.com/imsudoer/veil-releases/releases)
+# 1. server binary from GitHub Releases (https://github.com/Veil-Team/veil-releases/releases)
 install -m 0755 veil-server-<version>-linux-amd64 /usr/local/bin/veil-server
 mkdir -p /etc/veil && chmod 700 /etc/veil
 
@@ -880,6 +880,6 @@ curl -sS -o /dev/null -w '%{http_code}\n' https://host/veil
 
 - [SERVER.ru.md](SERVER.ru.md) — Russian translation of this guide.
 - [WINDOWS.md](WINDOWS.md), [ANDROID.md](ANDROID.md), [ENTWARE.md](ENTWARE.md) — client setup guides.
-- [Veil Releases](https://github.com/imsudoer/veil-releases/releases) — prebuilt binaries and `SHA256SUMS`.
+- [Veil Releases](https://github.com/Veil-Team/veil-releases/releases) — prebuilt binaries and `SHA256SUMS`.
 
 License: GPL-3.0.

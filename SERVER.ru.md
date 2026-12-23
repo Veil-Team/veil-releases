@@ -10,7 +10,7 @@ Cloudflare и TURN-резервы, управлять пользователям
 ## 0. Короткая версия
 
 ```sh
-# 1. бинарь сервера из релизов (https://github.com/imsudoer/veil-releases/releases)
+# 1. бинарь сервера из релизов (https://github.com/Veil-Team/veil-releases/releases)
 install -m 0755 veil-server-<version>-linux-amd64 /usr/local/bin/veil-server
 mkdir -p /etc/veil && chmod 700 /etc/veil
 
@@ -874,6 +874,6 @@ curl -sS -o /dev/null -w '%{http_code}\n' https://host/veil
 
 - [SERVER.md](SERVER.md) — английская версия этого руководства.
 - [WINDOWS.ru.md](WINDOWS.ru.md), [ANDROID.ru.md](ANDROID.ru.md), [ENTWARE.ru.md](ENTWARE.ru.md) — инструкции для клиентов.
-- [Veil Releases](https://github.com/imsudoer/veil-releases/releases) — готовые бинари и `SHA256SUMS`.
+- [Veil Releases](https://github.com/Veil-Team/veil-releases/releases) — готовые бинари и `SHA256SUMS`.
 
 Лицензия: GPL-3.0.

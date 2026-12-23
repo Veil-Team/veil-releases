@@ -1,5 +1,5 @@
 (() => {
-  const RELEASES_REPO = "imsudoer/veil-releases";
+  const RELEASES_REPO = "Veil-Team/veil-releases";
   const FALLBACK_VERSION = "0.1.0-alpha.19";
 
   const I18N = {

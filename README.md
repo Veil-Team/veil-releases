@@ -2,8 +2,8 @@
 
 Public release and installer mirror for **Veil** (source code lives in a separate private repository).
 
-- **Latest release (v0.1.0-beta.2)**: https://github.com/imsudoer/veil-releases/releases/tag/v0.1.0-beta.2
-- **All releases**: https://github.com/imsudoer/veil-releases/releases
+- **Latest release (v0.1.0-beta.2)**: https://github.com/Veil-Team/veil-releases/releases/tag/v0.1.0-beta.2
+- **All releases**: https://github.com/Veil-Team/veil-releases/releases
 
 ## Current Versions
 
@@ -18,16 +18,16 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-beta.2-android.apk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-android.apk) | 115.9 MB |
-| [`veil-0.1.0-beta.2-setup.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-setup.exe) | 25.5 MB |
-| [`veil-0.1.0-beta.2-win64.zip`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-win64.zip) | 25 MB |
-| [`veil-core_0.1.0-beta.2_aarch64-3.10.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_aarch64-3.10.ipk) | 5.3 MB |
-| [`veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk) | 5.6 MB |
-| [`veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk) | 5.4 MB |
-| [`veil-server-0.1.0-beta.2-linux-amd64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-amd64) | 19.6 MB |
-| [`veil-server-0.1.0-beta.2-linux-arm64`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-arm64) | 17.2 MB |
-| [`veil-server-0.1.0-beta.2-linux-armv7`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-armv7) | 17.4 MB |
-| [`veil-server-0.1.0-beta.2-win64.exe`](https://github.com/imsudoer/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-win64.exe) | 19.8 MB |
+| [`veil-0.1.0-beta.2-android.apk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-android.apk) | 115.9 MB |
+| [`veil-0.1.0-beta.2-setup.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-setup.exe) | 25.5 MB |
+| [`veil-0.1.0-beta.2-win64.zip`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-win64.zip) | 25 MB |
+| [`veil-core_0.1.0-beta.2_aarch64-3.10.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_aarch64-3.10.ipk) | 5.3 MB |
+| [`veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk) | 5.6 MB |
+| [`veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk) | 5.4 MB |
+| [`veil-server-0.1.0-beta.2-linux-amd64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-amd64) | 19.6 MB |
+| [`veil-server-0.1.0-beta.2-linux-arm64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-arm64) | 17.2 MB |
+| [`veil-server-0.1.0-beta.2-linux-armv7`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-armv7) | 17.4 MB |
+| [`veil-server-0.1.0-beta.2-win64.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-win64.exe) | 19.8 MB |
 
 ## SHA256SUMS
 
@@ -145,7 +145,7 @@ Faster uploads, adaptive routing fallback, automatic GeoIP/GeoSite rules, and th
 - **Adaptive self-learning (`AdaptiveStore`)**: failed/timed-out direct dials are learned into `learned_rules` and transparently routed through the tunnel on retry, with one-click promote or clear controls in the UI.
 - **Reworked Routing & Protocol UI**: global `Rule | Global` switch on `Home` and in the `Rules` tab, one-tap country direct bypass (`ru`/`su`/`xn--p1ai` + GeoIP/GeoSite + system proxy), compact service rulesets, ad blocking, protocol tuning (`fec`, `spread_mode`, `obfs`, `shape`, `preamble`, `rekey`), **DPI stealth level** presets (`Light` / `Balanced` / `Maximum`), and path diagnostics toggles.
 - **AmneziaWG 3.1-inspired Anti-AI DPI Stealth**: added `ObfsStealth` bimodal ACK-size flattening (`192–320` B floor without exceeding MTU budget), randomized pre-handshake `junk` / `auto` preambles with 2–14 ms IAT jitter, and ±20% probe interval jitter.
-- **GitHub Auto-Updater**: built-in release checks against `imsudoer/veil-releases` on startup and configurable background intervals, with SHA-256 verification and silent self-update on Windows / FileProvider APK install on Android.
+- **GitHub Auto-Updater**: built-in release checks against `Veil-Team/veil-releases` on startup and configurable background intervals, with SHA-256 verification and silent self-update on Windows / FileProvider APK install on Android.
 
 ## What's new in alpha.13
 
