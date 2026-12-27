@@ -2,47 +2,61 @@
 
 Public release and installer mirror for **Veil** (source code lives in a separate private repository).
 
-- **Latest release (v0.1.0-beta.2)**: https://github.com/Veil-Team/veil-releases/releases/tag/v0.1.0-beta.2
+- **Latest release (v0.1.0-beta.3)**: https://github.com/Veil-Team/veil-releases/releases/tag/v0.1.0-beta.3
 - **All releases**: https://github.com/Veil-Team/veil-releases/releases
 
 ## Current Versions
 
 | Platform | Version | Guide | Translation |
 | --- | --- | --- | --- |
-| Windows | `0.1.0-beta.2` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
-| Android | `0.1.0-beta.2` (code `34`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
-| Keenetic / Entware | `0.1.0-beta.2` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
-| Server | `0.1.0-beta.2` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
+| Windows | `0.1.0-beta.3` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
+| Android | `0.1.0-beta.3` (code `35`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
+| Keenetic / Entware | `0.1.0-beta.3` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
+| Server | `0.1.0-beta.3` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
 
-## Release Assets (`v0.1.0-beta.2`)
+## Release Assets (`v0.1.0-beta.3`)
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-beta.2-android.apk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-android.apk) | 115.9 MB |
-| [`veil-0.1.0-beta.2-setup.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-setup.exe) | 25.5 MB |
-| [`veil-0.1.0-beta.2-win64.zip`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-0.1.0-beta.2-win64.zip) | 25 MB |
-| [`veil-core_0.1.0-beta.2_aarch64-3.10.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_aarch64-3.10.ipk) | 5.3 MB |
-| [`veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk) | 5.6 MB |
-| [`veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk) | 5.4 MB |
-| [`veil-server-0.1.0-beta.2-linux-amd64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-amd64) | 19.6 MB |
-| [`veil-server-0.1.0-beta.2-linux-arm64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-arm64) | 17.2 MB |
-| [`veil-server-0.1.0-beta.2-linux-armv7`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-linux-armv7) | 17.4 MB |
-| [`veil-server-0.1.0-beta.2-win64.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.2/veil-server-0.1.0-beta.2-win64.exe) | 19.8 MB |
+| [`veil-0.1.0-beta.3-android.apk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-android.apk) | 115.9 MB |
+| [`veil-0.1.0-beta.3-setup.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-setup.exe) | 25.6 MB |
+| [`veil-0.1.0-beta.3-win64.zip`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-win64.zip) | 25.1 MB |
+| [`veil-core_0.1.0-beta.3_aarch64-3.10.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-core_0.1.0-beta.3_aarch64-3.10.ipk) | 5.3 MB |
+| [`veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk) | 5.6 MB |
+| [`veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk) | 5.4 MB |
+| [`veil-server-0.1.0-beta.3-linux-amd64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-amd64) | 19.6 MB |
+| [`veil-server-0.1.0-beta.3-linux-arm64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-arm64) | 17.2 MB |
+| [`veil-server-0.1.0-beta.3-linux-armv7`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-armv7) | 17.4 MB |
+| [`veil-server-0.1.0-beta.3-win64.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-win64.exe) | 19.8 MB |
 
 ## SHA256SUMS
 
 ```text
-85f330dc28140297af2d308f4ca8ad9b0924670e58bb467e74e6c163aa9d97f1  veil-0.1.0-beta.2-android.apk
-d6c28aa64b0c64934b0b069fb2fa6a3caf1f7e9d143974d2227624f888fc8b33  veil-0.1.0-beta.2-setup.exe
-0a313882142e4b1e64670a54f233751e195c99e67da3230855331ad38319b89d  veil-0.1.0-beta.2-win64.zip
-807610ce12af205e77f6ce18ce7c6cff410607382c07a4707831829b3ca9491b  veil-core_0.1.0-beta.2_aarch64-3.10.ipk
-7af825e3ba44f5805ef03e45ee041f15b75e72e84f896b9a1c8805b08577b2af  veil-core_0.1.0-beta.2_armv7sf-k3.2.ipk
-18f1c8f11a217aec6cf5ef04ac7054904d68dd6b208591e0ac479a84bfb0c6b0  veil-core_0.1.0-beta.2_mipselsf-k3.4.ipk
-9cc612766e2dc1b68e1ac5c1d0e893b2de989525f43731a87d232517e985e709  veil-server-0.1.0-beta.2-linux-amd64
-50e9fde8d01304c560a945bd66dbe1a3ebc4e34f9ebc53aaef026459266c49fd  veil-server-0.1.0-beta.2-linux-arm64
-d69bc8953d079e5346653799a3fb839c04bce69afcb3837ab95416e1e9b33d7a  veil-server-0.1.0-beta.2-linux-armv7
-28167ff91c4b24522f400d9826b126bd6318765fe81a28e7df5b5d028e160ee0  veil-server-0.1.0-beta.2-win64.exe
+1989e67e182afbd6b262d3aa9c1f3694ca29a84e690c0fc65be571bbd426212c  veil-0.1.0-beta.3-android.apk
+c216e18ce6d3891c021beb25ab87f48d79e6b05a98f2082bc743f84c8eb31a9b  veil-0.1.0-beta.3-setup.exe
+ec45a6a7ade74defdc9b278b09103fbd6d45d6ff45a6a70aae5477345eebaf86  veil-0.1.0-beta.3-win64.zip
+b4c6b798a5f16508226a74ceb569096f60c61f0d096209ca0c37d83d0aa83e17  veil-core_0.1.0-beta.3_aarch64-3.10.ipk
+51caa1078b2c936e44df82ecbc72ee08557ac026b60e7d9e4a60172f4605dacd  veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk
+15aed89ccae495e4af59cfc3a23cd8c8de2da57f131644fc597dfe3c31290330  veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk
+ac95bb2af78cc5c49a47c3bb9d047846e7ff32bb30b704bc6859982c079ce759  veil-server-0.1.0-beta.3-linux-amd64
+45ae741f8c782171dd5b32b74181c9e7023246476b97c71e56764fb932d06dbc  veil-server-0.1.0-beta.3-linux-arm64
+5ae3763e69a0f8f053060d1850f8a6313ddeaf7ace4c0a0289cb2e6ea6379d07  veil-server-0.1.0-beta.3-linux-armv7
+6e11f9b7c1f14b51d0d9eb4b0ea36cfb6eef978ca33414f7a37d4e66501d0132  veil-server-0.1.0-beta.3-win64.exe
 ```
+
+## What's new in beta.3
+
+Reliability and security fixes from the beta.2 audit, plus two client bugs reported by testers. `veil://` links and the wire format are unchanged; `veil-server` stays compatible with prior clients.
+
+- **Startup probe no longer starves on a dead transport (`core/client`, `core/transport`)**: `HandshakeTimeout` bounds a whole transport attempt (connect + handshake) and the probe budget is 25 s, so a black-holed TCP connect fails in seconds and the rest of the chain is still tried; the H2/QUIC stream is detached from the dial context so cancelling a probe cannot tear down an established stream. Fixes the "only one transport tried / connection failed: context deadline exceeded" failure after an update.
+- **Update cache stays small (`ui/`, Android)**: the updater prunes older downloaded packages before each download, and the Android app keeps only the newest package in its updates cache at startup (previously every ~120 MB APK stayed, growing the cache to a gigabyte).
+- **Path capacity counts only accepted packets (`core/client`, `core/transport`)**: failed sealing, send errors, partial FEC batches and local queue refusals no longer inflate the capacity estimate used by multipath spread.
+- **Flow-affinity tables reclaim expired slots (`core/server`)**: expired reverse-flow bindings from live peers are swept periodically together with the existing idle reaper, and reply-only flows expire without inbound refresh, keeping new bindings available.
+- **Transport and frame correctness (`core/transport`)**: H2 and QUIC response/control queue drops are counted and exposed, and the frame reader preserves complete frames and partial reads across read errors and deadlines.
+- **FEC expiry (`core/fec`)**: an expired pending block is discarded before a late shard is processed, preventing stale and fresh shards from mixing.
+- **Client handler publication (`core/client`)**: the manager binds the latest packet handlers before exposing a new session, closing a race where callbacks could see an older handler.
+- **Kill-switch cleanup recovery (`core/killswitch`)**: a failed firewall cleanup keeps the active snapshot so a retry or next-start repair can finish restoring the machine.
+- **Usage accounting recovery (`core/server`)**: before replacing malformed `usage.json`, the server writes a private byte-for-byte backup; CLI reads never write or recover, unreadable files stay untouched, and fresh counters are memory-only until the file is repaired. Recovery is refused if the file changed or is not a regular file.
 
 ## What's new in beta.2
 
