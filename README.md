@@ -10,7 +10,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 | Platform | Version | Guide | Translation |
 | --- | --- | --- | --- |
 | Windows | `0.1.0-beta.3` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
-| Android | `0.1.0-beta.3` (code `36`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
+| Android | `0.1.0-beta.3` (code `37`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
 | Keenetic / Entware | `0.1.0-beta.3` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
 | Server | `0.1.0-beta.3` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
 
@@ -18,30 +18,30 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-beta.3-android.apk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-android.apk) | 116 MB |
+| [`veil-0.1.0-beta.3-android.apk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-android.apk) | 116.2 MB |
 | [`veil-0.1.0-beta.3-setup.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-setup.exe) | 25.6 MB |
 | [`veil-0.1.0-beta.3-win64.zip`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-win64.zip) | 25.1 MB |
 | [`veil-core_0.1.0-beta.3_aarch64-3.10.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-core_0.1.0-beta.3_aarch64-3.10.ipk) | 5.3 MB |
 | [`veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk) | 5.6 MB |
 | [`veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk) | 5.4 MB |
-| [`veil-server-0.1.0-beta.3-linux-amd64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-amd64) | 19.6 MB |
-| [`veil-server-0.1.0-beta.3-linux-arm64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-arm64) | 17.2 MB |
-| [`veil-server-0.1.0-beta.3-linux-armv7`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-armv7) | 17.4 MB |
+| [`veil-server-0.1.0-beta.3-linux-amd64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-amd64) | 19.7 MB |
+| [`veil-server-0.1.0-beta.3-linux-arm64`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-arm64) | 17.3 MB |
+| [`veil-server-0.1.0-beta.3-linux-armv7`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-linux-armv7) | 17.5 MB |
 | [`veil-server-0.1.0-beta.3-win64.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-server-0.1.0-beta.3-win64.exe) | 19.8 MB |
 
 ## SHA256SUMS
 
 ```text
-745fb3c6f93dd49134ed3b74aee6f744111e790c8ed06724cb07c5bbec549806  veil-0.1.0-beta.3-android.apk
-080b1854ae3c962a5fbd25c406be7a52b0c2b5e826ecf24597c814b681b97f20  veil-0.1.0-beta.3-setup.exe
-8750d60097a52142340ce53545dcc4e61f687679f72a17577f387c53fea2fd64  veil-0.1.0-beta.3-win64.zip
-498bf40fd478f23955e691612e8ce68e06ae6669ee6c46a028848e35408578e2  veil-core_0.1.0-beta.3_aarch64-3.10.ipk
-e3c9fd6cfbb34936a03ed484f815d41326de147ea7d66a2ebc6cd3e13c35bde6  veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk
-bba13d2d86815c457e1f4b9dd4da2ea6473a884e8078ff29c559c463808377fc  veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk
-00618c2fabb795bfe5f9aa0939f736f4b749a1897ed543f78353c0e2508786cb  veil-server-0.1.0-beta.3-linux-amd64
-602f1a47b728f29e77f32c7a59a72b333fcdb14901b5bf16b8b2dfc29a37f055  veil-server-0.1.0-beta.3-linux-arm64
-c259a080aba001892f71dc257b94ae8a3268a8ecca43612d4eddef34bfa84e5b  veil-server-0.1.0-beta.3-linux-armv7
-b273ecb90aa628af9fdb82f0c095f15aeecda8ff298c794a59ea429dfc8a7980  veil-server-0.1.0-beta.3-win64.exe
+0e0996336318c99abf3b509af8cde3a0ca0d6598dfb928afd87f645e9dcf5a76  veil-0.1.0-beta.3-android.apk
+7ebf628cba7cc222eee7da968d99adf710f7546bb10c280737b8f86fcfd38ae0  veil-0.1.0-beta.3-setup.exe
+77697479c3412532b1ea87cd20cf9154f8238b91feaaa02ef6a15563ebf1c848  veil-0.1.0-beta.3-win64.zip
+54e94a8deb340ce798f4268d4e98bd85d6bf1e389b1cecc66fab3954071bccb7  veil-core_0.1.0-beta.3_aarch64-3.10.ipk
+4c272d5e1f0c7501560e7e6a18a0734924994c87ddcaab21e8cf3e619bac227d  veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk
+c31ef72a037cd2eb7ae4ad6447e0c3ca3ea4f0805e57f8a81f91d699496a5282  veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk
+ca0a6fdb0750611714a0ff6d84d81f43f452a1c55a60997cb896686f84c92ec8  veil-server-0.1.0-beta.3-linux-amd64
+3c0c7a313c120e9d0b5d793793918de1487094dba35b2781622aa22ed4bbd73f  veil-server-0.1.0-beta.3-linux-arm64
+ca6b70b792c32399e2a81d008ddfb6aeee859efac1e552cfba617260f5936fc4  veil-server-0.1.0-beta.3-linux-armv7
+97cf4655f997072858556c492fe9f17d2ba04bbcef803b439b05c312ed0c673f  veil-server-0.1.0-beta.3-win64.exe
 ```
 
 ## What's new in beta.3
