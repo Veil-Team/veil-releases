@@ -85,7 +85,7 @@ Out of the box `/opt/etc/veil/veil.conf` enables split routing (`ROUTING=rule`):
 - `BYPASS_GEOIP='ru,by'` and `BYPASS_GEOSITE='ru'` — direct domestic bypass using auto-fetched `geoip.dat` / `geosite.dat` (if blocked before tunnel startup, download defers until connected).
 - `PROXY_GEOSITE='youtube,discord,openai,instagram,meta,twitter'` — pinned through Veil even if domestic CDN IPs overlap.
 - `BLOCK_GEOSITE='category-ads-all'` — router-wide ad/tracker domain blocking (clear to `''` to disable).
-- `RULES_FILE=/opt/etc/veil/rules.txt` — pre-configured LAN/Keenetic bypass (`192.168.0.0/16`, `my.keenetic.net`) plus custom `proxy` / `direct` / `block` domain or CIDR rules.
+- `RULES_FILE=/opt/etc/veil/rules.txt` — pre-configured LAN/Keenetic bypass (`192.168.0.0/16`, `my.keenetic.net`) plus custom `proxy` / `direct` / `block` domain or CIDR rules. A domain matches itself and every subdomain; a leading `*.` is accepted as the same suffix (including the apex, so `*.example.com` matches `example.com` too).
 - `STEALTH=balanced` — matches desktop/Android DPI presets (`light`, `balanced`, `maximum`, or `link` to follow link defaults).
 - `ROUTING=global` — switches the router to tunnel all traffic through Veil (still respecting `BLOCK_GEOSITE` / `BLOCK_LIST`).
 
