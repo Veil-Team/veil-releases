@@ -43,6 +43,10 @@ Open **Servers -> card menu (`⋮`) -> Show QR** and scan it with Veil on Androi
 
 Paste an `https://…` subscription URL via **Servers -> Add subscription**. Click **Choose a server** on the subscription card to pick any server from the list; switching while connected cleanly reconnects once and resets counters.
 
+## Service Metadata & Editing a Subscription
+
+Server cards show the service description, device usage (`3/8 devices`) and traffic quota when the server reports them; a low quota gets a warning, and an exhausted quota stops at the error instead of retrying silently. Use **Servers -> card menu -> Edit URL** (or **Edit link**) to replace the source of an existing profile without deleting it; your chosen server inside a subscription is kept when the provider rewrites its link strings.
+
 ## Coexisting with Other Proxies (Karing / v2rayN)
 
 If another tool already owns the Windows system proxy, Veil refuses to silently overwrite it and shows a prompt on `Home`:

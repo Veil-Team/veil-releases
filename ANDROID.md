@@ -29,6 +29,10 @@ One `veil://…` link supports up to 8 simultaneous devices (`alpha.6+`). On des
 - **Anti-DPI Stealth Level (`Settings -> Protocol`)**: pick **Light**, **Balanced**, or **Maximum** presets (`obfs=stealth`, randomized `auto`/`junk` preambles, cover shaping, and multipath spread control).
 - **Whitelist TURN Fallback (`Settings -> VK account`, VK Teams & Telemost)**: when an existing link hits VK's anonymous-call block (`960/9005`) without a signed-in VK account, Veil automatically falls back to anonymous **VK Teams** guest TURN (`vkteams`). You can still sign into VK under **Settings -> VK account** (in-app WebView or cookies/token import, exportable to routers) or use open **Yandex Telemost** links (`telemost.yandex.ru/j/...` in `vkh`).
 
+## Subscriptions & Service Metadata
+
+Server cards show the service description, device usage and traffic quota when the server reports them; an exhausted quota ends the connection with the reason. Use the card menu -> **Edit URL** to replace a subscription URL without deleting the profile; the selected server is kept by endpoint even if the provider rewrites link strings.
+
 ## Controls & Background Behavior
 
 - **Ongoing notification** ("Veil is on") displays live status, speed/transport/uptime toggles (**Settings -> Notification**), and a **Stop** action.

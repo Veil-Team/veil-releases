@@ -10,7 +10,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 | Platform | Version | Guide | Translation |
 | --- | --- | --- | --- |
 | Windows | `0.1.0-beta.3` | [WINDOWS.md](WINDOWS.md) | [RU](WINDOWS.ru.md) |
-| Android | `0.1.0-beta.3` (code `35`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
+| Android | `0.1.0-beta.3` (code `36`) | [ANDROID.md](ANDROID.md) | [RU](ANDROID.ru.md) |
 | Keenetic / Entware | `0.1.0-beta.3` | [ENTWARE.md](ENTWARE.md) | [RU](ENTWARE.ru.md) |
 | Server | `0.1.0-beta.3` | [SERVER.md](SERVER.md) | [RU](SERVER.ru.md) |
 
@@ -18,7 +18,7 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 
 | File | Size |
 | --- | --- |
-| [`veil-0.1.0-beta.3-android.apk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-android.apk) | 115.9 MB |
+| [`veil-0.1.0-beta.3-android.apk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-android.apk) | 116 MB |
 | [`veil-0.1.0-beta.3-setup.exe`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-setup.exe) | 25.6 MB |
 | [`veil-0.1.0-beta.3-win64.zip`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-0.1.0-beta.3-win64.zip) | 25.1 MB |
 | [`veil-core_0.1.0-beta.3_aarch64-3.10.ipk`](https://github.com/Veil-Team/veil-releases/releases/download/v0.1.0-beta.3/veil-core_0.1.0-beta.3_aarch64-3.10.ipk) | 5.3 MB |
@@ -32,16 +32,16 @@ Public release and installer mirror for **Veil** (source code lives in a separat
 ## SHA256SUMS
 
 ```text
-1989e67e182afbd6b262d3aa9c1f3694ca29a84e690c0fc65be571bbd426212c  veil-0.1.0-beta.3-android.apk
-c216e18ce6d3891c021beb25ab87f48d79e6b05a98f2082bc743f84c8eb31a9b  veil-0.1.0-beta.3-setup.exe
-ec45a6a7ade74defdc9b278b09103fbd6d45d6ff45a6a70aae5477345eebaf86  veil-0.1.0-beta.3-win64.zip
-b4c6b798a5f16508226a74ceb569096f60c61f0d096209ca0c37d83d0aa83e17  veil-core_0.1.0-beta.3_aarch64-3.10.ipk
-51caa1078b2c936e44df82ecbc72ee08557ac026b60e7d9e4a60172f4605dacd  veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk
-15aed89ccae495e4af59cfc3a23cd8c8de2da57f131644fc597dfe3c31290330  veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk
-ac95bb2af78cc5c49a47c3bb9d047846e7ff32bb30b704bc6859982c079ce759  veil-server-0.1.0-beta.3-linux-amd64
-45ae741f8c782171dd5b32b74181c9e7023246476b97c71e56764fb932d06dbc  veil-server-0.1.0-beta.3-linux-arm64
-5ae3763e69a0f8f053060d1850f8a6313ddeaf7ace4c0a0289cb2e6ea6379d07  veil-server-0.1.0-beta.3-linux-armv7
-6e11f9b7c1f14b51d0d9eb4b0ea36cfb6eef978ca33414f7a37d4e66501d0132  veil-server-0.1.0-beta.3-win64.exe
+745fb3c6f93dd49134ed3b74aee6f744111e790c8ed06724cb07c5bbec549806  veil-0.1.0-beta.3-android.apk
+080b1854ae3c962a5fbd25c406be7a52b0c2b5e826ecf24597c814b681b97f20  veil-0.1.0-beta.3-setup.exe
+8750d60097a52142340ce53545dcc4e61f687679f72a17577f387c53fea2fd64  veil-0.1.0-beta.3-win64.zip
+498bf40fd478f23955e691612e8ce68e06ae6669ee6c46a028848e35408578e2  veil-core_0.1.0-beta.3_aarch64-3.10.ipk
+e3c9fd6cfbb34936a03ed484f815d41326de147ea7d66a2ebc6cd3e13c35bde6  veil-core_0.1.0-beta.3_armv7sf-k3.2.ipk
+bba13d2d86815c457e1f4b9dd4da2ea6473a884e8078ff29c559c463808377fc  veil-core_0.1.0-beta.3_mipselsf-k3.4.ipk
+00618c2fabb795bfe5f9aa0939f736f4b749a1897ed543f78353c0e2508786cb  veil-server-0.1.0-beta.3-linux-amd64
+602f1a47b728f29e77f32c7a59a72b333fcdb14901b5bf16b8b2dfc29a37f055  veil-server-0.1.0-beta.3-linux-arm64
+c259a080aba001892f71dc257b94ae8a3268a8ecca43612d4eddef34bfa84e5b  veil-server-0.1.0-beta.3-linux-armv7
+b273ecb90aa628af9fdb82f0c095f15aeecda8ff298c794a59ea429dfc8a7980  veil-server-0.1.0-beta.3-win64.exe
 ```
 
 ## What's new in beta.3
@@ -57,6 +57,9 @@ Reliability and security fixes from the beta.2 audit, plus two client bugs repor
 - **Client handler publication (`core/client`)**: the manager binds the latest packet handlers before exposing a new session, closing a race where callbacks could see an older handler.
 - **Kill-switch cleanup recovery (`core/killswitch`)**: a failed firewall cleanup keeps the active snapshot so a retry or next-start repair can finish restoring the machine.
 - **Usage accounting recovery (`core/server`)**: before replacing malformed `usage.json`, the server writes a private byte-for-byte backup; CLI reads never write or recover, unreadable files stay untouched, and fresh counters are memory-only until the file is repaired. Recovery is refused if the file changed or is not a regular file.
+
+- **Service metadata and limits (`core/proto`, `core/server`, `core/client`, `core/linkcfg`, sidecar, mobile, `ui/`)**: the server announces its service name, description, effective device ceiling and used-device count, plus per-user quota and rate cap via the authenticated `TypeServerMeta` (`0x0E`) control frame; the quota sweep sends a `warning` notice at 80% and an `exhausted` notice before revoking the session, and the client stops reconnecting on exhaustion instead of timing out on silently refused handshakes. Subscription headers `Profile-Title` and `Profile-Description` carry the provider name and description before the first connection, and the desktop/TV cards show the description, `3/8 devices` and quota badges with a warning under 20% remaining. Per-user `deviceLimit` is available through `user add -devices N` and `user devices -name U -devices N`; `init -service-name NAME -description TEXT` writes the server identity to `link.json`. Old clients ignore the new control types, and `0x0D` WSS advert still goes to clients without the new capability bit.
+- **Ordered server manifest and in-place subscription URL edit (`core/proto`, `core/server`, `core/linkcfg`, `ui/`)**: `TypeServerManifest` (`0x10`) carries the server-authoritative WSS front order, endpoint rotation and egress list for capable clients, cached in `server-manifest.json` keyed by server public key, so an operator can reorder or replace fronts without reissuing links (clients without the capability keep using `0x0D`). Desktop and TV server cards add **Edit URL** / **Edit link** to change an existing profile source without deleting it; the selected server is preserved by endpoint even when the provider rewrites its link strings. This rebuild keeps the `0.1.0-beta.3` version name and uses Android `versionCode 36` so existing beta.3 installs upgrade in place.
 
 ## What's new in beta.2
 
